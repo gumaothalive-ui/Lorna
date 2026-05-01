@@ -1,0 +1,57 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --rose-50: #fff1f2;
+  --rose-100: #ffe4e6;
+  --rose-200: #fecdd3;
+  --rose-400: #fb7185;
+  --rose-500: #f43f5e;
+  --rose-600: #e11d48;
+  --pink-300: #f9a8d4;
+  --pink-400: #f472b6;
+  --pink-500: #ec4899;
+  --purple-200: #e9d5ff;
+  --purple-300: #d8b4fe;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fff0f5 0%, #fce7f3 40%, #f3e8ff 100%);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+}
+
+/* Scrollbar hidden but functional */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Global animation: floating heart particles */
+@keyframes floatUp {
+  0%   { transform: translateY(0) rotate(0deg) scale(1); opacity: 0.8; }
+  50%  { transform: translateY(-40vh) rotate(15deg) scale(1.1); opacity: 0.5; }
+  100% { transform: translateY(-90vh) rotate(-10deg) scale(0.8); opacity: 0; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { text-shadow: 0 0 20px rgba(244, 63, 94, 0.4), 0 0 40px rgba(244, 63, 94, 0.2); }
+  50%       { text-shadow: 0 0 40px rgba(244, 63, 94, 0.8), 0 0 80px rgba(244, 63, 94, 0.4), 0 0 120px rgba(244, 63, 94, 0.2); }
+}
+
+@keyframes bounce-gentle {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50%       { transform: translateY(-6px) scale(1.03); }
+}

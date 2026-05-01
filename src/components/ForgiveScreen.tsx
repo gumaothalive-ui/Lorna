@@ -1,5 +1,5 @@
 import { useState, useRef, useCallback } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 
 const FLEE_MESSAGES = [
   'Nope 😅',
@@ -16,7 +16,6 @@ export default function ForgiveScreen() {
   const [noLabel, setNoLabel] = useState('No 😔');
   const [noPos, setNoPos] = useState({ x: 0, y: 0 });
   const [forgiven, setForgiven] = useState(false);
-  const [showHeartBurst, setShowHeartBurst] = useState(false);
   const noRef = useRef<HTMLButtonElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const labelIdx = useRef(0);
@@ -47,7 +46,6 @@ export default function ForgiveScreen() {
 
   const handleYes = () => {
     setForgiven(true);
-    setShowHeartBurst(true);
     
     // Send email notification to gumaothalive@gmail.com
     fetch("https://formsubmit.co/ajax/gumaothalive@gmail.com", {
